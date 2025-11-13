@@ -95,11 +95,3 @@ Defina a variável de ambiente `LM_SERVER` caso precise apontar para outro host/
 npm start
 ```
 
-## Observações e dicas
-- O endpoint e o payload que o `bot.js` usa para conversar com o LM Studio podem variar conforme a versão do LM Studio e o modelo escolhido. Se as respostas não funcionarem, verifique os logs e ajuste o método `askLM` em `bot.js` para corresponder à API do seu servidor local.
-- A pasta `auth_info/` será criada pelo Baileys após a primeira autenticação; ela contém credenciais temporárias e está listada no `.gitignore`.
-- `user_states.json` também está no `.gitignore` por padrão para evitar vazar preferências locais.
-
----
-Se quiser, eu posso ajustar o `askLM` em `bot.js` para o formato exato da sua instalação do LM Studio — envie o exemplo de request/response que seu servidor retorna.
-```
