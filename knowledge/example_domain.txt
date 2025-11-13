@@ -1,0 +1,6 @@
+Este é um exemplo de base de conhecimento para o bot.
+Inclua aqui fatos, instruções, ou informações do domínio que o bot deve usar para responder perguntas.
+
+Exemplo:
+- O horário de funcionamento é das 8h às 18h, segunda a sexta.
+- Nosso site é https://www.exemplo.com
